@@ -8,8 +8,8 @@ Source: https://mask-api.icloud.com/egress-ip-ranges.csv
 
 | File | Raw CIDRs | Collapsed CIDRs | Reduction |
 |---|---|---|---|
-| [all.txt](all.txt) | 285,229 | 13,963 | 95.1% |
-| [ipv4.txt](ipv4.txt) | 41,864 | 3,381 | 91.9% |
+| [all.txt](all.txt) | 285,238 | 13,942 | 95.1% |
+| [ipv4.txt](ipv4.txt) | 41,873 | 3,360 | 92.0% |
 | [ipv6.txt](ipv6.txt) | 243,365 | 10,582 | 95.7% |
 
 ## Reducing CIDR count
